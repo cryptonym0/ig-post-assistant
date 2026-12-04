@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Runback — Event post assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap top"><a class="logo" href="#">RUNBACK<span>.</span></a><span class="top-note">YOUR EVENT POST ASSISTANT</span></div></header>
+  <main class="wrap">
+    
+    <div class="layout" style="margin-top: 28px"><div class="inputs">
+      <section class="card"><div class="section-title"><span class="number">01</span><div><h2>Your brand</h2><p>Set this once. Change it whenever you want.</p></div><span class="saved" id="save-status">SAVED ON THIS DEVICE</span></div>
+        <div class="grid"><label>Voice &amp; tone <input id="voice" placeholder="e.g. laid-back, competitive, honest"></label><label>Caption style <select id="style"><option value="short">Short and direct</option><option value="reflective">A little more reflective</option></select></label></div>
+        <label>About you &amp; your values <textarea id="values" rows="2" placeholder="What matters to you on and off the board?"></textarea></label>
+        <label>Sponsor handles <input id="sponsors" placeholder="@boardsponsor, @wheelsponsor"></label>
+        <label>Default hashtags <input id="hashtags" placeholder="#downhillskateboarding #skateboarding"></label>
+        <label>Words or phrases to avoid <input id="avoid" placeholder="e.g. stoked, journey"></label>
+        <div class="brand-actions"><button type="button" class="brand-action" id="save-brand-file">SAVE DEFAULT FILE</button><label class="brand-action brand-load">LOAD DEFAULT FILE<input type="file" id="load-brand-file" accept=".json,application/json"></label></div><p class="hint" id="brand-file-status" role="status"></p><p class="hint">These details stay in this browser. The MVP uses a simple template, so voice notes are saved for your reference rather than interpreted by AI.</p>
+      </section>
+      <section class="card"><div class="section-title"><span class="number">02</span><div><h2>The event</h2><p>Keep it simple. Bullet points are perfect.</p></div></div>
+        <label class="upload" for="photos"><span class="upload-icon">↗</span><strong>Add your photos</strong><small>Choose one or more images · kept in this browser session</small><input type="file" id="photos" accept="image/*" multiple></label><div id="photo-list" class="photo-list"></div>
+        <div class="grid"><label>Event name <input id="event" placeholder="e.g. Whistler Longboard Festival"></label><label>Location <input id="location" placeholder="e.g. Whistler, BC"></label><label>Result <input id="result" placeholder="e.g. 4th place"></label><label>Event date <input id="date" type="date"></label></div>
+        <label>Race notes <textarea id="notes" rows="4" placeholder="What happened? A favorite moment, track conditions, a good battle..."></textarea></label>
+        <label>Event mentions <input id="mentions" placeholder="@organizer, @photographer, @eventsponsor"></label>
+        <label>Collaborator handles <input id="collaborators" placeholder="@collaborator"></label>
+        <label>Photo tag handles <input id="photo-tags" placeholder="@rider, @photographer"></label>
+        <label>When do you want to post? <input id="post-time" type="datetime-local"></label>
+        <button class="primary" id="generate">BUILD MY DRAFT <span>↗</span></button>
+      </section>
+    </div><aside><section class="preview card"><div class="section-title"><span class="number">03</span><div><h2>Your draft</h2><p>A starting point, not the final word.</p></div></div>
+      <div id="preview-photo" class="preview-photo"><span>YOUR PHOTOS<br>GO HERE</span></div><div id="preview-count" class="preview-count">NO PHOTOS ADDED</div>
+      <label for="caption">Caption <span class="editable">EDITABLE</span></label><textarea id="caption" rows="10" placeholder="Add your event details, then build your draft."></textarea>
+      <div id="details" class="details"><p>Your location, tags, and post time will show up here.</p></div>
+      <button class="secondary" id="copy">COPY CAPTION <span>↗</span></button><p id="copy-status" class="hint" role="status"></p>
+      <div class="notice"><strong>READY TO POST?</strong><p>Copy your caption and add the photos, location, tags, and collaborators in Instagram or Meta Business Suite. This MVP does not connect or schedule posts for you.</p></div>
+    </section></aside></div>
+    <footer>BUILT FOR THE RIDE <span>✳</span> MADE FOR YOUR VOICE</footer>
+  </main><script src="app.js"></script><script src="brand-file.js"></script>
+</body></html>
+
+
+
+
